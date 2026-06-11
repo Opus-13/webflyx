@@ -1,2 +1,7 @@
+# files to ignore
+
 secure
+
+*.html
+
 guilty_pleasures.md
